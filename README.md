@@ -1,35 +1,36 @@
 # Julián David Cristancho Niño
 
-**Systems Engineering Student | Information Security · Secure Software Engineering · DevSecOps**
+**Systems Engineering student at Fundación Universitaria Konrad Lorenz**  
+Application security · Software engineering · Applied AI
 
-I am a systems engineering undergraduate with a growing focus on application security, vulnerability analysis and the rigorous evaluation of security controls. I enjoy building software, investigating how systems fail and learning how to make them more secure, reliable and reproducible.
-
-I am particularly interested in the intersection of cybersecurity, software engineering and applied AI, and I aspire to pursue a research-oriented career and postgraduate studies.
+I’m interested in how teams can verify that software protects the people who use it. My work on a parenting research platform has led me to explore how applications handle identity, consent and access to sensitive information. I plan to pursue graduate studies in information security.
 
 ## Selected projects
 
-| Project | Focus | My involvement |
-| --- | --- | --- |
-| [CrianzApp](https://github.com/Marianagmn/CrianzApp) | AI-assisted platform for responsible parenting | Collaborative project: access control, consent, audit logging, automated testing, CI/CD and repository security |
-| [AsistenteCrianza](https://github.com/Criss190/AsistenteCrianza) | Retrieval-augmented generation (RAG) and evidence-grounded AI | Academic research prototype: document retrieval, citations, agent tools and evaluation |
-| [Sprache](https://github.com/Marianagmn/Sprache) | German language learning mobile application | Collaborative project: React Native/Expo frontend, navigation, reusable components and interface documentation |
+### [CrianzApp](https://github.com/Marianagmn/CrianzApp) · Security and backend engineering
 
-## Technical toolkit
+I contribute to a collaborative degree project supporting doctoral research in psychology. My work includes account management, session handling, consent records and automated checks.
 
-- **Security and quality:** application security, role-based access control, audit logging, automated testing, dependency and secret scanning, OWASP ZAP.
-- **Development:** Python, Java, JavaScript, TypeScript, React Native, SQL and PostgreSQL.
-- **Engineering:** Linux, Git, GitHub Actions, Docker, CI/CD and collaborative development.
-- **Applied AI:** retrieval-augmented generation, tool calling, prompt design and evaluation.
+Two merged pull requests illustrate my contributions.
 
-## Learning and research interests
+- [Accounts, sessions and consent · #36](https://github.com/Marianagmn/CrianzApp/pull/36) — Implemented account and session flows with PostgreSQL and recorded consent separately by purpose and version.
+- [Integration and stabilization · #53](https://github.com/Marianagmn/CrianzApp/pull/53) — Consolidated the team’s work across several development cycles and addressed compatibility issues.
 
-- Vulnerability analysis and secure software design
-- Evidence-based evaluation of security mechanisms
-- Trustworthy, responsible AI systems
-- Reproducible experiments and scientific software engineering
+### Zoo registry · Full-stack development and testing
+
+A coursework project connecting an Angular interface to an Express API backed by MongoDB.
+
+- [Angular frontend](https://github.com/Criss190/api-zoo) — Five tests cover routing, HTTP requests, table rendering, empty results and service failures.
+- [Express API](https://github.com/Criss190/apizoologico-2) — Two model tests and an [HTTP integration test](https://github.com/Criss190/apizoologico-2/blob/main/test/animals.test.js) exercise validation and the record lifecycle in an isolated MongoDB database.
+
+### [Sprache](https://github.com/Marianagmn/Sprache) · Mobile development
+
+I contributed to the React Native and Expo frontend of this collaborative German language learning app, including navigation, reusable components and interface documentation.
 
 ## Additional coursework
 
-[Applied AI workshop](https://github.com/Criss190/Taller_Practico1) · [Gemini API integration](https://github.com/Criss190/gemini-api) · [Database Systems II](https://github.com/Criss190/Bases-de-datos-II)
-
-*The repositories in this profile include collaborative projects and educational prototypes. I distinguish my contributions from team work and do not present coursework as production systems.*
+| Area | Work |
+| --- | --- |
+| Database systems | [Oracle and PostgreSQL exercises, audit triggers and reports](https://github.com/Criss190/Bases-de-datos-II) |
+| Applied AI | [Python workshop](https://github.com/Criss190/Taller_Practico1) · [Gemini API integration](https://github.com/Criss190/gemini-api) · [Prompt design](https://github.com/Criss190/Estructura_Promp) |
+| Software design | [Model–View–Controller in Java](https://github.com/Criss190/tecnicas2) |
